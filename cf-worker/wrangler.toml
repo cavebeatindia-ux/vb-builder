@@ -1,0 +1,9 @@
+name = "vybb-builder-watchdog"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+SPACE_URL = "https://cavebeatindia-ux-vybb-builder.hf.space"
+
+[triggers]
+crons = ["*/10 * * * *"]
